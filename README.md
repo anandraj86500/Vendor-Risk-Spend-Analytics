@@ -49,7 +49,6 @@ with deliberately injected issues. Multi-currency (INR/USD/EUR),
 
 Power BI Desktop · Power Query (M) · DAX · Python (data generation)
 
-## Dashboard
 
-![Spend Overview](public/Spend_Overview.png)
-![Off-Contract](public/Off-Contract.png)
+
+
